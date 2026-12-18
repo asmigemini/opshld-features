@@ -1,0 +1,770 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opshld + CloudShift — Interactive Game Roadmap</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="49f2a6a62852bb44===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#38BDF8',
+        'on-primary': '#041E3A',
+        'primary-container': '#0C2D4D',
+        'on-primary-container': '#BAE6FD',
+        'secondary': '#2DD4BF',
+        'on-secondary': '#042F2E',
+        'secondary-container': '#0B3B38',
+        'on-secondary-container': '#99F6E4',
+        'tertiary': '#C084FC',
+        'on-tertiary': '#2E1065',
+        'tertiary-container': '#3B1764',
+        'on-tertiary-container': '#E9D5FF',
+        'error': '#F87171',
+        'on-error': '#450A0A',
+        'error-container': '#450A0A',
+        'on-error-container': '#FECACA',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#052E16',
+        'on-success-container': '#BBF7D0',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#451A03',
+        'on-warning-container': '#FDE68A',
+        'background': '#070B14',
+        'on-background': '#F1F5F9',
+        'surface': '#0E1525',
+        'surface-dim': '#090E1A',
+        'surface-container-lowest': '#070B14',
+        'surface-container-low': '#131C31',
+        'surface-container': '#19243D',
+        'surface-container-high': '#22304F',
+        'on-surface': '#F1F5F9',
+        'on-surface-variant': '#94A3B8',
+        'outline': '#94A3B8',
+        'outline-variant': '#263554',
+        'inverse-surface': '#F1F5F9',
+        'inverse-on-surface': '#070B14',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.9px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '21px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '15px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Game HUD Top Bar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <div class="w-8 h-8 rounded bg-primary-container border border-primary/40 flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">map</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Opshld</span>
+            <span class="text-outline" aria-hidden="true">+</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-secondary">CloudShift</span>
+          </div>
+        </a>
+
+        <!-- Discovery Progress HUD -->
+        <div class="hidden md:flex items-center gap-gutter-md">
+          <div class="flex items-center gap-2">
+            <span class="font-mono text-mono-sm text-outline">ROADMAP PROGRESS</span>
+            <div class="w-36 h-2 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant">
+              <div id="hud-progress-bar" class="h-full bg-tertiary rounded-full transition-all duration-surface-enter" style="width:8%"></div>
+            </div>
+            <span id="hud-progress-text" class="font-mono text-mono-sm text-tertiary tabular-nums">1 / 12</span>
+          </div>
+        </div>
+
+        <nav aria-label="Roadmap acts" class="hidden sm:flex items-center gap-gutter-sm">
+          <a href="#act-opshld" class="px-2.5 py-1 rounded bg-primary-container border border-primary/30 text-on-primary-container font-label text-label-sm hover:opacity-90">Act I: Opshld</a>
+          <a href="#act-cloudshift" class="px-2.5 py-1 rounded bg-secondary-container border border-secondary/30 text-on-secondary-container font-label text-label-sm hover:opacity-90">Act II: CloudShift</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO: Quest Briefing -->
+      <section class="bg-surface-dim border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+            <div class="max-w-2xl">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-container border border-tertiary/40 mb-gutter-sm">
+                <span class="material-symbols-outlined text-[15px] text-tertiary" aria-hidden="true">sports_esports</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-tertiary-container">12-Step Interactive Cloud Roadmap · Video-Ready</span>
+              </div>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance mb-gutter-sm">
+                One Ecosystem. Complete Cloud Intelligence.
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+                Follow the 12-step roadmap from initial cloud connection to live migration execution. Click any step node to enlarge it into an interactive game stage with live controls and a 16:9 video walkthrough slot.
+              </p>
+            </div>
+
+            <!-- Quick Launch / Resume CTA -->
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-gutter-sm shrink-0">
+              <button type="button" onclick="openStepModal(0)" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_arrow</span>
+                <span>Start Roadmap (Step 01)</span>
+              </button>
+              <button type="button" onclick="openStepModal(7)" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-secondary-container border border-secondary/40 text-on-secondary-container font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">rocket_launch</span>
+                <span>Jump to CloudShift (Step 08)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT I: OPSHLD ROADMAP TRACK (STEPS 01 - 07) -->
+      <section id="act-opshld" class="py-gutter-xl md:py-section border-b border-outline-variant">
+        <div class="max-w-5xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm mb-gutter-xl">
+            <div>
+              <span class="font-mono text-mono-sm text-primary uppercase">ACT I · MULTI-CLOUD INTELLIGENCE</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">OPSHLD Roadmap (Steps 01 – 07)</h2>
+            </div>
+            <span class="font-mono text-mono-sm text-outline">Click any step to enlarge</span>
+          </div>
+
+          <!-- Vertical Winding Roadmap Spine -->
+          <div id="opshld-roadmap-track" class="relative space-y-gutter-lg"></div>
+        </div>
+      </section>
+
+      <!-- ECOSYSTEM BRIDGE CONNECTOR -->
+      <div class="bg-surface-container-low border-b border-outline-variant py-gutter-md">
+        <div class="max-w-5xl mx-auto px-gutter-md md:px-page-margin flex items-center justify-center gap-gutter-md">
+          <div class="h-px flex-1 bg-primary/40"></div>
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface border border-tertiary/50 text-tertiary font-mono text-mono-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">south</span>
+            <span>OPSHLD INSIGHTS FEED CLOUDSHIFT MIGRATION</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">south</span>
+          </div>
+          <div class="h-px flex-1 bg-secondary/40"></div>
+        </div>
+      </div>
+
+      <!-- ACT II: CLOUDSHIFT ROADMAP TRACK (STEPS 08 - 12) -->
+      <section id="act-cloudshift" class="py-gutter-xl md:py-section bg-surface-dim">
+        <div class="max-w-5xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm mb-gutter-xl">
+            <div>
+              <span class="font-mono text-mono-sm text-secondary uppercase">ACT II · INTELLIGENT CLOUD MIGRATION</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">CLOUDSHIFT Roadmap (Steps 08 – 12)</h2>
+            </div>
+            <span class="font-mono text-mono-sm text-outline">Click any step to enlarge</span>
+          </div>
+
+          <!-- Vertical Winding Roadmap Spine -->
+          <div id="cloudshift-roadmap-track" class="relative space-y-gutter-lg"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface border-t border-outline-variant py-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          Opshld + CloudShift Interactive Game Roadmap · Dark Gemini Theme
+        </span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline">
+          Frontend demonstration · Click any step to enlarge
+        </span>
+      </div>
+    </footer>
+
+    <!-- ENLARGED GAME-STAGE MODAL FOR EVERY ROADMAP STEP -->
+    <div id="step-stage-modal" hidden role="dialog" aria-modal="true" aria-labelledby="stage-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-sm md:p-gutter-lg bg-background/90">
+      <div class="w-full max-w-5xl rounded-lg bg-surface border-2 border-primary/50 shadow-2xl overflow-hidden flex flex-col">
+
+        <!-- Stage Top HUD -->
+        <div class="px-gutter-lg py-gutter-md bg-surface-container-low border-b border-outline-variant flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span id="stage-step-pill" class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-mono text-mono-sm">STEP 01</span>
+            <div>
+              <span id="stage-act" class="block font-mono text-mono-sm text-outline">ACT I · OPSHLD</span>
+              <h3 id="stage-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Step Title</h3>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="stepStage(-1)" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-surface border border-outline-variant font-label text-label-md text-on-surface hover:border-primary">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+              <span class="hidden sm:inline">Prev Step</span>
+            </button>
+            <button type="button" onclick="stepStage(1)" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-surface border border-outline-variant font-label text-label-md text-on-surface hover:border-primary">
+              <span class="hidden sm:inline">Next Step</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+            </button>
+            <button type="button" onclick="closeStepModal()" aria-label="Close enlarged step" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface border border-outline-variant text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Stage Body: Left Feature Skill List + Right Interactive & Video Area -->
+        <div class="p-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left: Features inside this Step -->
+          <div class="lg:col-span-5 space-y-gutter-sm">
+            <p id="stage-purpose" class="font-body text-body-sm text-on-surface-variant mb-gutter-sm"></p>
+            <span class="block font-mono text-mono-sm text-tertiary uppercase">Select Feature to Inspect</span>
+            <div id="stage-feature-list" class="space-y-2"></div>
+          </div>
+
+          <!-- Right: Feature Video Walkthrough Slot + Interactive Module Playground -->
+          <div class="lg:col-span-7 space-y-gutter-md">
+
+            <!-- 16:9 Interface Video Slot for Selected Feature -->
+            <div class="rounded-md bg-surface-dim border border-outline-variant overflow-hidden">
+              <div class="px-gutter-md py-2 bg-surface-container-low border-b border-outline-variant flex items-center justify-between">
+                <span id="stage-feat-name" class="font-label text-label-lg text-on-surface">Feature Name</span>
+                <span id="stage-video-slot" class="font-mono text-mono-sm text-tertiary">slot: demo.mp4</span>
+              </div>
+              <div class="aspect-video flex flex-col items-center justify-center p-gutter-md text-center bg-surface-container-lowest">
+                <button type="button" onclick="toggleStageVideo()" class="w-14 h-14 rounded-full bg-tertiary-container border border-tertiary/50 text-tertiary flex items-center justify-center mb-gutter-sm hover:scale-105 transition-transform duration-state-change">
+                  <span id="stage-play-icon" class="material-symbols-outlined text-[28px]" aria-hidden="true">play_arrow</span>
+                </button>
+                <span id="stage-video-label" class="font-title text-title-md text-on-surface mb-1">Interface Video Walkthrough Slot</span>
+                <span id="stage-feat-desc" class="font-body text-body-sm text-on-surface-variant max-w-md"></span>
+              </div>
+            </div>
+
+            <!-- Interactive Frontend Playground for this Step -->
+            <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md">
+              <div class="flex items-center justify-between mb-gutter-sm">
+                <span class="font-label text-label-md text-primary">Interactive Step Playground</span>
+                <span class="font-mono text-mono-sm text-outline">Frontend Demo State</span>
+              </div>
+              <div id="stage-playground"></div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const ROADMAP_STEPS = [
+      // ACT I: OPSHLD (0 - 6)
+      {
+        id: 'settings',
+        act: 'ACT I · OPSHLD',
+        num: '01',
+        icon: 'settings',
+        accent: 'primary',
+        title: 'Settings — Connect Cloud Accounts',
+        quest: 'Link AWS, GCP, Azure & Linode accounts into Opshld.',
+        purpose: 'Manage multiple cloud accounts from a centralized interface.',
+        features: [
+          { name: 'Multiple cloud account connections', desc: 'Centralized registry for all connected cloud providers.' },
+          { name: 'AWS account connection', desc: 'Illustrative AWS account connection & status toggle.' },
+          { name: 'GCP account connection', desc: 'Illustrative GCP project connection & status toggle.' },
+          { name: 'Azure account connection', desc: 'Illustrative Azure subscription status.' },
+          { name: 'Linode account connection', desc: 'Illustrative Linode account status.' },
+          { name: 'Manage connected accounts', desc: 'Enable or disconnect demo cloud accounts.' }
+        ],
+        playground: function () {
+          return '<div class="grid grid-cols-2 gap-2">' +
+            '<button type="button" onclick="toggleDemoConn(this)" class="p-2.5 rounded bg-surface border border-outline-variant flex justify-between items-center"><span class="font-label text-label-md">AWS</span><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm">Connected</span></button>' +
+            '<button type="button" onclick="toggleDemoConn(this)" class="p-2.5 rounded bg-surface border border-outline-variant flex justify-between items-center"><span class="font-label text-label-md">GCP</span><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm">Connected</span></button>' +
+            '<button type="button" onclick="toggleDemoConn(this)" class="p-2.5 rounded bg-surface border border-outline-variant flex justify-between items-center"><span class="font-label text-label-md">Azure</span><span class="px-2 py-0.5 rounded-full bg-surface-container text-outline text-label-sm">Not Connected</span></button>' +
+            '<button type="button" onclick="toggleDemoConn(this)" class="p-2.5 rounded bg-surface border border-outline-variant flex justify-between items-center"><span class="font-label text-label-md">Linode</span><span class="px-2 py-0.5 rounded-full bg-surface-container text-outline text-label-sm">Not Connected</span></button>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'overview',
+        act: 'ACT I · OPSHLD',
+        num: '02',
+        icon: 'dashboard',
+        accent: 'primary',
+        title: 'Overview — Unified Cloud Health',
+        quest: 'Inspect overall cloud health score, spend & security summary.',
+        purpose: 'Provide a unified overview of the cloud environment.',
+        features: [
+          { name: 'Overall cloud health score', desc: 'Single composite readiness score across connected clouds.' },
+          { name: 'Cloud expenditure and cost overview', desc: 'Monthly spend summary across active accounts.' },
+          { name: 'Security overview', desc: 'Active security posture alerts at a glance.' },
+          { name: 'Consolidated infrastructure visibility', desc: 'Unified health telemetry in one view.' }
+        ],
+        playground: function () {
+          return '<div class="grid grid-cols-3 gap-2">' +
+            '<div class="p-2.5 rounded bg-surface border border-outline-variant"><span class="block text-label-sm text-outline">Health</span><span class="font-mono text-title-lg text-success tabular-nums">94/100</span></div>' +
+            '<div class="p-2.5 rounded bg-surface border border-outline-variant"><span class="block text-label-sm text-outline">Spend</span><span class="font-mono text-title-lg text-primary tabular-nums">$18,420</span></div>' +
+            '<div class="p-2.5 rounded bg-surface border border-outline-variant"><span class="block text-label-sm text-outline">Alerts</span><span class="font-mono text-title-lg text-warning tabular-nums">3</span></div>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'assets',
+        act: 'ACT I · OPSHLD',
+        num: '03',
+        icon: 'dns',
+        accent: 'primary',
+        title: 'Multi-Cloud Assets — Live Inventory',
+        quest: 'Inspect CPU, memory & storage utilization across providers.',
+        purpose: 'Provide centralized visibility into cloud infrastructure assets.',
+        features: [
+          { name: 'Unified asset inventory', desc: 'Browse compute, database, and storage resources.' },
+          { name: 'Real-time memory utilization', desc: 'Monitor memory load percentages.' },
+          { name: 'Real-time CPU utilization', desc: 'Monitor CPU load percentages.' },
+          { name: 'Real-time storage utilization', desc: 'Track storage capacity usage.' },
+          { name: 'Multi-cloud infrastructure visibility', desc: 'Compare AWS and GCP resource utilization.' }
+        ],
+        playground: function () {
+          return '<div class="space-y-2">' +
+            '<div class="p-2.5 rounded bg-surface border border-outline-variant"><div class="flex justify-between text-label-sm mb-1"><span>AWS Compute</span><span class="font-mono text-primary">CPU 68% · MEM 74%</span></div><div class="h-1.5 rounded-full bg-surface-container-high"><div class="h-full bg-primary rounded-full" style="width:68%"></div></div></div>' +
+            '<div class="p-2.5 rounded bg-surface border border-outline-variant"><div class="flex justify-between text-label-sm mb-1"><span>GCP Storage</span><span class="font-mono text-secondary">STO 81%</span></div><div class="h-1.5 rounded-full bg-surface-container-high"><div class="h-full bg-secondary rounded-full" style="width:81%"></div></div></div>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'finops',
+        act: 'ACT I · OPSHLD',
+        num: '04',
+        icon: 'savings',
+        accent: 'success',
+        title: 'FinOps — Cost Optimization',
+        quest: 'Discover top saving opportunities & optimization recommendations.',
+        purpose: 'Help organizations understand and optimize cloud expenditure.',
+        features: [
+          { name: 'Cost optimization recommendations', desc: 'Actionable rightsizing and cleanup suggestions.' },
+          { name: 'Top saving opportunities', desc: 'Ranked monthly savings opportunities.' },
+          { name: 'Cloud Cost Analyzer integration', desc: 'Links directly into cross-cloud cost modeling.' },
+          { name: 'Potential infrastructure savings', desc: 'Estimated monthly savings breakdown.' }
+        ],
+        playground: function () {
+          return '<div class="space-y-1.5">' +
+            '<div class="flex justify-between p-2 rounded bg-surface border border-outline-variant"><span class="text-body-sm">Rightsize idle compute nodes</span><span class="font-mono text-mono-sm text-success">-$1,840/mo</span></div>' +
+            '<div class="flex justify-between p-2 rounded bg-surface border border-outline-variant"><span class="text-body-sm">Archive unattached volumes</span><span class="font-mono text-mono-sm text-success">-$720/mo</span></div>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'security',
+        act: 'ACT I · OPSHLD',
+        num: '05',
+        icon: 'verified_user',
+        accent: 'warning',
+        title: 'Security — Posture & Protection',
+        quest: 'Assess Critical/High/Medium/Low severity, Bot & Cloud Armor.',
+        purpose: 'Provide visibility into cloud security posture and protection.',
+        features: [
+          { name: 'Cloud security severity assessment', desc: 'Critical, High, Medium, and Low severity breakdown.' },
+          { name: 'Security resolution recommendations', desc: 'Guided remediation steps for findings.' },
+          { name: 'Bot protection coverage', desc: 'Automated bot defense coverage metrics.' },
+          { name: 'Cloud Armor activities', desc: 'Blocked edge threats and policy activity.' }
+        ],
+        playground: function () {
+          return '<div class="grid grid-cols-4 gap-2">' +
+            '<div class="p-2 rounded bg-error-container text-on-error-container"><span class="block text-label-sm">Critical</span><span class="font-mono text-title-md">1</span></div>' +
+            '<div class="p-2 rounded bg-warning-container text-on-warning-container"><span class="block text-label-sm">High</span><span class="font-mono text-title-md">3</span></div>' +
+            '<div class="p-2 rounded bg-primary-container text-on-primary-container"><span class="block text-label-sm">Medium</span><span class="font-mono text-title-md">7</span></div>' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant"><span class="block text-label-sm">Armor</span><span class="font-mono text-title-md text-success">98.4%</span></div>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'analyzer',
+        act: 'ACT I · OPSHLD',
+        num: '06',
+        icon: 'compare_arrows',
+        accent: 'primary',
+        title: 'Cloud Cost Analyzer — Provider Scenarios',
+        quest: 'Simulate AWS ↔ GCP infrastructure & migration cost comparisons.',
+        purpose: 'Compare cloud infrastructure costs across providers and migration scenarios.',
+        features: [
+          { name: 'AWS to GCP cost comparison', desc: 'Compare current AWS spend vs estimated GCP spend.' },
+          { name: 'GCP to AWS cost comparison', desc: 'Compare current GCP spend vs estimated AWS spend.' },
+          { name: 'AWS to AWS cost comparison', desc: 'Intra-AWS optimization modeling.' },
+          { name: 'GCP to GCP cost comparison', desc: 'Intra-GCP optimization modeling.' },
+          { name: 'Cloud migration cost estimation', desc: 'Illustrative cost delta before migrating.' }
+        ],
+        playground: function () {
+          return '<div class="space-y-2">' +
+            '<div class="grid grid-cols-2 gap-2"><select id="rm-src" onchange="updateRmCost()" class="rounded bg-surface border border-outline-variant text-on-surface text-label-md py-1 px-2"><option value="AWS" selected>Source: AWS</option><option value="GCP">Source: GCP</option></select>' +
+            '<select id="rm-dst" onchange="updateRmCost()" class="rounded bg-surface border border-outline-variant text-on-surface text-label-md py-1 px-2"><option value="GCP" selected>Dest: GCP</option><option value="AWS">Dest: AWS</option></select></div>' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant flex justify-between"><span id="rm-cost-lbl" class="font-label text-label-md">AWS → GCP</span><span id="rm-cost-val" class="font-mono text-mono-sm text-success">$12,400 → $10,660 (-14%)</span></div>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'whatsapp',
+        act: 'ACT I · OPSHLD',
+        num: '07',
+        icon: 'chat',
+        accent: 'tertiary',
+        title: 'WhatsApp Assistant — AI Cloud Copilot',
+        quest: 'Query infrastructure, incidents & savings via WhatsApp AI (Demo).',
+        purpose: 'Enable users to interact with their cloud environment through a WhatsApp-based AI assistant.',
+        features: [
+          { name: 'Conversational cloud assistance', desc: 'Natural-language AI interface for cloud ops.' },
+          { name: 'Cloud infrastructure information', desc: 'Ask for connected account and health summaries.' },
+          { name: 'Cloud resource summaries', desc: 'Retrieve CPU, memory, and workload status.' },
+          { name: 'Cloud incident information', desc: 'Check active incidents and alerts.' },
+          { name: 'Security and cost-related insights', desc: 'Surface FinOps and security recommendations.' },
+          { name: 'Natural-language queries', desc: 'Frontend demonstration of conversational queries.' }
+        ],
+        playground: function () {
+          return '<div class="space-y-2">' +
+            '<div class="flex gap-1.5"><button type="button" onclick="setRmWa(0)" class="px-2 py-1 rounded bg-primary text-on-primary text-label-sm">Overview</button><button type="button" onclick="setRmWa(1)" class="px-2 py-1 rounded bg-surface border border-outline-variant text-label-sm">Savings</button></div>' +
+            '<div id="rm-wa-box" class="p-2.5 rounded bg-surface border border-outline-variant text-body-sm">Your cloud environment currently has connected AWS and GCP accounts. Here is a summary of your infrastructure health, resource utilization and security posture.</div>' +
+            '</div>';
+        }
+      },
+
+      // ACT II: CLOUDSHIFT (7 - 11)
+      {
+        id: 'cs-accounts',
+        act: 'ACT II · CLOUDSHIFT',
+        num: '08',
+        icon: 'manage_accounts',
+        accent: 'secondary',
+        title: 'Account Manager — Source & Destination Pairing',
+        quest: 'Pair saved AWS and GCP accounts for migration.',
+        purpose: 'Manage source and destination cloud accounts.',
+        features: [
+          { name: 'Saved cloud accounts', desc: 'Manage saved AWS and GCP account profiles.' },
+          { name: 'AWS & GCP account management', desc: 'Organize source and destination credentials.' },
+          { name: 'AWS to GCP account pairing', desc: 'Pair AWS source to GCP destination.' },
+          { name: 'GCP to GCP account pairing', desc: 'Pair GCP source to GCP destination.' },
+          { name: 'GCP to AWS account pairing', desc: 'Pair GCP source to AWS destination.' }
+        ],
+        playground: function () {
+          return '<div class="p-2.5 rounded bg-surface border border-outline-variant flex items-center justify-between"><span class="font-mono text-mono-sm">aws-prod-01 (AWS)</span><span class="material-symbols-outlined text-secondary" aria-hidden="true">arrow_forward</span><span class="font-mono text-mono-sm">gcp-core-eu (GCP)</span></div>';
+        }
+      },
+      {
+        id: 'cs-dashboard',
+        act: 'ACT II · CLOUDSHIFT',
+        num: '09',
+        icon: 'monitoring',
+        accent: 'secondary',
+        title: 'Migration Dashboard — Command Overview',
+        quest: 'Review total, completed, running, failed migrations & inventory.',
+        purpose: 'Provide a centralized view of migration activities.',
+        features: [
+          { name: 'Overall migration statistics', desc: 'Total, Completed, Running, and Failed counts.' },
+          { name: 'Migration status overview', desc: 'High-level status across all runs.' },
+          { name: 'Migration progress visibility', desc: 'Track active migration progress.' },
+          { name: 'Service inventory', desc: '39 available migration workflows.' }
+        ],
+        playground: function () {
+          return '<div class="grid grid-cols-4 gap-2">' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant"><span class="block text-label-sm text-outline">Total</span><span class="font-mono text-title-md">28</span></div>' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant"><span class="block text-label-sm text-success">Done</span><span class="font-mono text-title-md text-success">21</span></div>' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant"><span class="block text-label-sm text-secondary">Running</span><span class="font-mono text-title-md text-secondary">3</span></div>' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant"><span class="block text-label-sm text-error">Failed</span><span class="font-mono text-title-md text-error">1</span></div>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'cs-new',
+        act: 'ACT II · CLOUDSHIFT',
+        num: '10',
+        icon: 'rocket_launch',
+        accent: 'secondary',
+        title: 'New Migration — Select Workflow Direction',
+        quest: 'Choose from GCP→AWS (13), GCP→GCP (12), or AWS→GCP (14).',
+        purpose: 'Initiate cloud migration workflows across three supported directions.',
+        features: [
+          { name: 'GCP to AWS — 13 Migration Workflows', desc: 'Workflow placeholders for GCP to AWS migrations.' },
+          { name: 'GCP to GCP — 12 Migration Workflows', desc: 'Workflow placeholders for GCP to GCP migrations.' },
+          { name: 'AWS to GCP — 14 Migration Workflows', desc: 'Workflow placeholders for AWS to GCP migrations.' }
+        ],
+        playground: function () {
+          return '<div class="grid grid-cols-3 gap-2">' +
+            '<div class="p-2 rounded bg-surface border border-secondary text-center"><span class="block text-label-sm">GCP → AWS</span><span class="font-mono text-title-md text-secondary">13</span></div>' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant text-center"><span class="block text-label-sm">GCP → GCP</span><span class="font-mono text-title-md">12</span></div>' +
+            '<div class="p-2 rounded bg-surface border border-outline-variant text-center"><span class="block text-label-sm">AWS → GCP</span><span class="font-mono text-title-md">14</span></div>' +
+            '</div>';
+        }
+      },
+      {
+        id: 'cs-config',
+        act: 'ACT II · CLOUDSHIFT',
+        num: '11',
+        icon: 'tune',
+        accent: 'secondary',
+        title: 'Configurations — CDN & Load Balancer',
+        quest: 'Configure CDN & AWS-to-GCP Load Balancer settings.',
+        purpose: 'Configure migration requirements and destination infrastructure.',
+        features: [
+          { name: 'CDN migration configurations', desc: 'Frontend-only preview for origin, TTL, and TLS.' },
+          { name: 'AWS to GCP load balancer configurations', desc: 'Map AWS ALB to GCP HTTPS Load Balancer.' }
+        ],
+        playground: function () {
+          return '<div class="p-2.5 rounded bg-surface border border-outline-variant flex justify-between text-label-sm"><span>CDN: cdn.app-demo.internal</span><span class="font-mono text-secondary">LB: global-https-lb</span></div>';
+        }
+      },
+      {
+        id: 'cs-live',
+        act: 'ACT II · CLOUDSHIFT',
+        num: '12',
+        icon: 'timeline',
+        accent: 'secondary',
+        title: 'Live & Past Migrations — Execute & Report',
+        quest: 'Monitor Live, History, Logs, Reports & Cancel Demo Run.',
+        purpose: 'Monitor ongoing migrations and review historical migration activity.',
+        features: [
+          { name: 'Live migration monitoring', desc: 'Real-time progress bar and status.' },
+          { name: 'Past migration history', desc: 'Completed migration audit list.' },
+          { name: 'Migration logs', desc: 'Monospace execution log stream.' },
+          { name: 'Migration reports', desc: 'Summary validation reports.' },
+          { name: 'Migration cancellation (Demo)', desc: 'Cancel active demo run in local state.' }
+        ],
+        playground: function () {
+          return '<div class="p-2.5 rounded bg-surface border border-outline-variant space-y-2">' +
+            '<div class="flex justify-between items-center"><span class="font-label text-label-md">prod-workload-shift-04</span><span id="rm-mig-st" class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container text-label-sm">Running · 72%</span></div>' +
+            '<button type="button" onclick="toggleRmCancel()" class="px-2.5 py-1 rounded bg-error-container text-on-error-container text-label-sm font-label">Cancel Migration (Demo)</button>' +
+            '</div>';
+        }
+      }
+    ];
+
+    const exploredSteps = new Set([0]);
+    let currentStepIdx = 0;
+    let currentFeatIdx = 0;
+
+    function renderRoadmapTracks() {
+      const opTrack = document.getElementById('opshld-roadmap-track');
+      const csTrack = document.getElementById('cloudshift-roadmap-track');
+      opTrack.innerHTML = '';
+      csTrack.innerHTML = '';
+
+      ROADMAP_STEPS.forEach(function (step, idx) {
+        const isOpshld = idx < 7;
+        const container = isOpshld ? opTrack : csTrack;
+        const isLeft = idx % 2 === 0;
+        const explored = exploredSteps.has(idx);
+
+        const row = document.createElement('div');
+        row.className = 'flex items-center gap-gutter-md ' + (isLeft ? 'md:pr-24' : 'md:pl-24');
+
+        const nodeBtn = document.createElement('button');
+        nodeBtn.type = 'button';
+        nodeBtn.onclick = function () { openStepModal(idx); };
+        nodeBtn.className = 'group w-full text-left rounded-lg bg-surface border ' +
+          (explored ? 'border-' + step.accent : 'border-outline-variant') +
+          ' p-gutter-md hover:border-' + step.accent + ' hover:scale-[1.01] transition-all duration-state-change flex items-center justify-between gap-gutter-md';
+
+        nodeBtn.innerHTML =
+          '<div class="flex items-center gap-gutter-md">' +
+            '<div class="w-12 h-12 rounded-md bg-surface-container border border-outline-variant flex flex-col items-center justify-center shrink-0">' +
+              '<span class="font-mono text-mono-sm text-' + step.accent + '">' + step.num + '</span>' +
+              '<span class="material-symbols-outlined text-[18px] text-on-surface" aria-hidden="true">' + step.icon + '</span>' +
+            '</div>' +
+            '<div>' +
+              '<div class="flex items-center gap-2 mb-0.5">' +
+                '<h3 class="font-title text-title-md text-on-surface">' + step.title + '</h3>' +
+                (explored ? '<span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Explored</span>' : '') +
+              '</div>' +
+              '<p class="font-body text-body-sm text-on-surface-variant">' + step.quest + '</p>' +
+            '</div>' +
+          '</div>' +
+          '<div class="flex items-center gap-gutter-sm shrink-0">' +
+            '<span class="hidden sm:inline-block px-2.5 py-1 rounded-full bg-surface-container-low border border-outline-variant font-mono text-mono-sm text-outline">' + step.features.length + ' Features</span>' +
+            '<span class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-' + step.accent + '-container text-on-' + step.accent + '-container font-label text-label-sm">' +
+              '<span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_full</span>' +
+              '<span class="hidden sm:inline">Enlarge</span>' +
+            '</span>' +
+          '</div>';
+
+        row.appendChild(nodeBtn);
+        container.appendChild(row);
+      });
+
+      const pct = Math.round((exploredSteps.size / ROADMAP_STEPS.length) * 100);
+      document.getElementById('hud-progress-bar').style.width = pct + '%';
+      document.getElementById('hud-progress-text').textContent = exploredSteps.size + ' / ' + ROADMAP_STEPS.length;
+    }
+
+    function openStepModal(idx) {
+      currentStepIdx = idx;
+      currentFeatIdx = 0;
+      exploredSteps.add(idx);
+      renderRoadmapTracks();
+      renderStageModal();
+      document.getElementById('step-stage-modal').hidden = false;
+    }
+
+    function closeStepModal() {
+      document.getElementById('step-stage-modal').hidden = true;
+    }
+
+    function stepStage(delta) {
+      const next = (currentStepIdx + delta + ROADMAP_STEPS.length) % ROADMAP_STEPS.length;
+      openStepModal(next);
+    }
+
+    function renderStageModal() {
+      const step = ROADMAP_STEPS[currentStepIdx];
+      document.getElementById('stage-step-pill').textContent = 'STEP ' + step.num;
+      document.getElementById('stage-act').textContent = step.act;
+      document.getElementById('stage-title').textContent = step.title;
+      document.getElementById('stage-purpose').textContent = step.purpose;
+      document.getElementById('stage-playground').innerHTML = step.playground();
+
+      const list = document.getElementById('stage-feature-list');
+      list.innerHTML = '';
+      step.features.forEach(function (f, i) {
+        const active = i === currentFeatIdx;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = function () {
+          currentFeatIdx = i;
+          renderStageModal();
+        };
+        btn.className = 'w-full text-left p-2.5 rounded border transition-colors duration-state-change flex items-center justify-between gap-2 ' +
+          (active ? 'bg-primary-container border-primary text-on-surface' : 'bg-surface-container-low border-outline-variant text-on-surface-variant hover:border-outline');
+        btn.innerHTML = '<span class="font-label text-label-md">' + f.name + '</span><span class="material-symbols-outlined text-[16px] text-tertiary" aria-hidden="true">play_circle</span>';
+        list.appendChild(btn);
+      });
+
+      const feat = step.features[currentFeatIdx];
+      document.getElementById('stage-feat-name').textContent = feat.name;
+      document.getElementById('stage-feat-desc').textContent = feat.desc;
+      const slug = feat.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      document.getElementById('stage-video-slot').textContent = 'slot: ' + slug + '.mp4';
+      document.getElementById('stage-play-icon').textContent = 'play_arrow';
+      document.getElementById('stage-video-label').textContent = 'Interface Video Walkthrough Slot';
+    }
+
+    function toggleStageVideo() {
+      const icon = document.getElementById('stage-play-icon');
+      const lbl = document.getElementById('stage-video-label');
+      const playing = icon.textContent === 'pause';
+      icon.textContent = playing ? 'play_arrow' : 'pause';
+      lbl.textContent = playing ? 'Interface Video Walkthrough Slot' : 'Demo Video Slot Active (Attach MP4/WebM Recording)';
+    }
+
+    function toggleDemoConn(btn) {
+      const pill = btn.lastElementChild;
+      const conn = pill.textContent.trim() === 'Connected';
+      pill.textContent = conn ? 'Not Connected' : 'Connected';
+      pill.className = conn
+        ? 'px-2 py-0.5 rounded-full bg-surface-container text-outline text-label-sm'
+        : 'px-2 py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm';
+    }
+
+    function updateRmCost() {
+      const s = document.getElementById('rm-src').value;
+      const d = document.getElementById('rm-dst').value;
+      const map = {
+        'AWS-GCP': '$12,400 → $10,660 (-14%)',
+        'GCP-AWS': '$10,660 → $11,890 (+11%)',
+        'AWS-AWS': '$12,400 → $11,160 (-10%)',
+        'GCP-GCP': '$10,660 → $9,810 (-8%)'
+      };
+      document.getElementById('rm-cost-lbl').textContent = s + ' → ' + d;
+      document.getElementById('rm-cost-val').textContent = map[s + '-' + d];
+    }
+
+    function setRmWa(i) {
+      const msgs = [
+        'Your cloud environment currently has connected AWS and GCP accounts. Here is a summary of your infrastructure health, resource utilization and security posture.',
+        'There are potential optimization opportunities across your cloud resources. Review the FinOps module for detailed recommendations.'
+      ];
+      document.getElementById('rm-wa-box').textContent = msgs[i];
+    }
+
+    let rmCancelled = false;
+    function toggleRmCancel() {
+      rmCancelled = !rmCancelled;
+      const st = document.getElementById('rm-mig-st');
+      st.textContent = rmCancelled ? 'Cancelled (Demo)' : 'Running · 72%';
+      st.className = rmCancelled
+        ? 'px-2 py-0.5 rounded-full bg-error-container text-on-error-container text-label-sm'
+        : 'px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container text-label-sm';
+    }
+
+    renderRoadmapTracks();
+  </script>
+
+
+</body></html>

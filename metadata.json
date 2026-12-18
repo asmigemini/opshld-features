@@ -1,0 +1,6 @@
+{
+  "name": "Opshld + CloudShift — Interactive Game Roadmap",
+  "description": "An interactive 12-step cloud intelligence and migration game roadmap showcasing Opshld and CloudShift capabilities with live feature playgrounds and 16:9 walkthrough slots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

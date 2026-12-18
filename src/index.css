@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #38BDF8;
+  --color-on-primary: #041E3A;
+  --color-primary-container: #0C2D4D;
+  --color-on-primary-container: #BAE6FD;
+
+  --color-secondary: #2DD4BF;
+  --color-on-secondary: #042F2E;
+  --color-secondary-container: #0B3B38;
+  --color-on-secondary-container: #99F6E4;
+
+  --color-tertiary: #C084FC;
+  --color-on-tertiary: #2E1065;
+  --color-tertiary-container: #3B1764;
+  --color-on-tertiary-container: #E9D5FF;
+
+  --color-error: #F87171;
+  --color-on-error: #450A0A;
+  --color-error-container: #450A0A;
+  --color-on-error-container: #FECACA;
+
+  --color-success: #4ADE80;
+  --color-on-success: #052E16;
+  --color-success-container: #052E16;
+  --color-on-success-container: #BBF7D0;
+
+  --color-warning: #FBBF24;
+  --color-on-warning: #451A03;
+  --color-warning-container: #451A03;
+  --color-on-warning-container: #FDE68A;
+
+  --color-background: #070B14;
+  --color-on-background: #F1F5F9;
+
+  --color-surface: #0E1525;
+  --color-surface-dim: #090E1A;
+  --color-surface-container-lowest: #070B14;
+  --color-surface-container-low: #131C31;
+  --color-surface-container: #19243D;
+  --color-surface-container-high: #22304F;
+  --color-on-surface: #F1F5F9;
+  --color-on-surface-variant: #94A3B8;
+
+  --color-outline: #94A3B8;
+  --color-outline-variant: #263554;
+
+  --color-inverse-surface: #F1F5F9;
+  --color-inverse-on-surface: #070B14;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
